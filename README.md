@@ -42,6 +42,7 @@
 | [2506-count-pairs-of-similar-strings](https://github.com/mohdanas-hue/LEETCODE/tree/master/2506-count-pairs-of-similar-strings) |
 | [3169-count-days-without-meetings](https://github.com/mohdanas-hue/LEETCODE/tree/master/3169-count-days-without-meetings) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/mohdanas-hue/LEETCODE/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3364-minimum-positive-sum-subarray](https://github.com/mohdanas-hue/LEETCODE/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/mohdanas-hue/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/mohdanas-hue/LEETCODE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/mohdanas-hue/LEETCODE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -273,6 +274,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/mohdanas-hue/LEETCODE/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/mohdanas-hue/LEETCODE/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/mohdanas-hue/LEETCODE/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [3364-minimum-positive-sum-subarray](https://github.com/mohdanas-hue/LEETCODE/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/mohdanas-hue/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Prefix Sum
 |  |
@@ -282,6 +284,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/mohdanas-hue/LEETCODE/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/mohdanas-hue/LEETCODE/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2256-minimum-average-difference](https://github.com/mohdanas-hue/LEETCODE/tree/master/2256-minimum-average-difference) |
+| [3364-minimum-positive-sum-subarray](https://github.com/mohdanas-hue/LEETCODE/tree/master/3364-minimum-positive-sum-subarray) |
 ## Rolling Hash
 |  |
 | ------- |
