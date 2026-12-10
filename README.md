@@ -130,6 +130,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/mohdanas-hue/LEETCODE/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/mohdanas-hue/LEETCODE/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mohdanas-hue/LEETCODE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/mohdanas-hue/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/mohdanas-hue/LEETCODE/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2506-count-pairs-of-similar-strings](https://github.com/mohdanas-hue/LEETCODE/tree/master/2506-count-pairs-of-similar-strings) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/mohdanas-hue/LEETCODE/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -517,6 +518,7 @@
 | ------- |
 | [0682-baseball-game](https://github.com/mohdanas-hue/LEETCODE/tree/master/0682-baseball-game) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/mohdanas-hue/LEETCODE/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/mohdanas-hue/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/mohdanas-hue/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/mohdanas-hue/LEETCODE/tree/master/3360-stone-removal-game) |
 ## Data Stream
