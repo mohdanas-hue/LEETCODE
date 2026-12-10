@@ -40,6 +40,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/mohdanas-hue/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/mohdanas-hue/LEETCODE/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2506-count-pairs-of-similar-strings](https://github.com/mohdanas-hue/LEETCODE/tree/master/2506-count-pairs-of-similar-strings) |
+| [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/mohdanas-hue/LEETCODE/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3169-count-days-without-meetings](https://github.com/mohdanas-hue/LEETCODE/tree/master/3169-count-days-without-meetings) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/mohdanas-hue/LEETCODE/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/mohdanas-hue/LEETCODE/tree/master/3364-minimum-positive-sum-subarray) |
